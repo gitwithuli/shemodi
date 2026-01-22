@@ -1,0 +1,142 @@
+{
+  "common": {
+    "search": "Search",
+    "listings": "Listings",
+    "price": "Price",
+    "location": "Location",
+    "contact": "Contact",
+    "call": "Call",
+    "message": "Message",
+    "share": "Share",
+    "favorite": "Add to favorites",
+    "remove": "Remove",
+    "save": "Save",
+    "cancel": "Cancel",
+    "apply": "Apply",
+    "clear": "Clear",
+    "all": "All",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "showMore": "Show more",
+    "showLess": "Show less"
+  },
+  "nav": {
+    "home": "Home",
+    "cars": "Cars",
+    "realEstate": "Real Estate",
+    "electronics": "Electronics",
+    "furniture": "Furniture",
+    "postAd": "Post Ad",
+    "login": "Login",
+    "register": "Register",
+    "myAds": "My Ads",
+    "favorites": "Favorites",
+    "messages": "Messages",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "home": {
+    "hero": {
+      "title": "Buy & Sell in the Caucasus",
+      "subtitle": "Cars, real estate, and more",
+      "searchPlaceholder": "What are you looking for?"
+    },
+    "categories": "Categories",
+    "featured": "Featured Listings",
+    "recent": "Recent Listings",
+    "viewAll": "View All",
+    "postAd": "Post Ad",
+    "readyToSell": "Ready to sell something?",
+    "reachBuyers": "Post your ad for free and reach thousands of buyers.",
+    "stats": {
+      "listings": "listings",
+      "users": "users",
+      "cities": "cities"
+    },
+    "newPlatform": "The new platform for the Caucasus"
+  },
+  "search": {
+    "title": "Search Results",
+    "allListings": "All Listings",
+    "filters": "Filters",
+    "sort": {
+      "label": "Sort by",
+      "newest": "Newest first",
+      "oldest": "Oldest first",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low"
+    },
+    "results": "{count} listings found",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "listing": {
+    "description": "Description",
+    "specifications": "Specifications",
+    "location": "Location",
+    "seller": "Seller",
+    "similar": "Similar Listings",
+    "views": "views",
+    "posted": "Posted",
+    "updated": "Updated",
+    "promoted": "Featured",
+    "verified": "Verified",
+    "memberSince": "Member since"
+  },
+  "categories": {
+    "cars": "Cars",
+    "realEstate": "Real Estate",
+    "electronics": "Electronics",
+    "furniture": "Furniture",
+    "clothing": "Clothing",
+    "other": "Other"
+  },
+  "filters": {
+    "category": "Category",
+    "location": "Location",
+    "priceRange": "Price Range",
+    "minPrice": "Min",
+    "maxPrice": "Max",
+    "make": "Make",
+    "model": "Model",
+    "year": "Year",
+    "yearFrom": "Year from",
+    "yearTo": "Year to",
+    "mileage": "Mileage",
+    "fuelType": "Fuel Type",
+    "transmission": "Transmission",
+    "propertyType": "Type",
+    "rooms": "Rooms",
+    "area": "Area",
+    "floor": "Floor"
+  },
+  "fuel": {
+    "petrol": "Petrol",
+    "diesel": "Diesel",
+    "hybrid": "Hybrid",
+    "electric": "Electric",
+    "gas": "Gas"
+  },
+  "transmission": {
+    "automatic": "Automatic",
+    "manual": "Manual",
+    "tiptronic": "Tiptronic"
+  },
+  "property": {
+    "apartment": "Apartment",
+    "house": "House",
+    "commercial": "Commercial",
+    "land": "Land"
+  },
+  "breadcrumb": {
+    "home": "Home"
+  },
+  "footer": {
+    "about": "About Us",
+    "contact": "Contact",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "help": "Help",
+    "copyright": "© 2025 Shemodi. All rights reserved."
+  }
+}

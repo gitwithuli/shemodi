@@ -1,0 +1,142 @@
+{
+  "common": {
+    "search": "ძებნა",
+    "listings": "განცხადებები",
+    "price": "ფასი",
+    "location": "მდებარეობა",
+    "contact": "კონტაქტი",
+    "call": "დარეკვა",
+    "message": "შეტყობინება",
+    "share": "გაზიარება",
+    "favorite": "ფავორიტებში დამატება",
+    "remove": "წაშლა",
+    "save": "შენახვა",
+    "cancel": "გაუქმება",
+    "apply": "გამოყენება",
+    "clear": "გასუფთავება",
+    "all": "ყველა",
+    "loading": "იტვირთება...",
+    "noResults": "შედეგი ვერ მოიძებნა",
+    "showMore": "მეტის ნახვა",
+    "showLess": "ნაკლები"
+  },
+  "nav": {
+    "home": "მთავარი",
+    "cars": "ავტომობილები",
+    "realEstate": "უძრავი ქონება",
+    "electronics": "ელექტრონიკა",
+    "furniture": "ავეჯი",
+    "postAd": "განცხადების დამატება",
+    "login": "შესვლა",
+    "register": "რეგისტრაცია",
+    "myAds": "ჩემი განცხადებები",
+    "favorites": "ფავორიტები",
+    "messages": "შეტყობინებები",
+    "settings": "პარამეტრები",
+    "logout": "გასვლა"
+  },
+  "home": {
+    "hero": {
+      "title": "იყიდე და გაყიდე კავკასიაში",
+      "subtitle": "ავტომობილები, უძრავი ქონება და სხვა",
+      "searchPlaceholder": "რას ეძებთ?"
+    },
+    "categories": "კატეგორიები",
+    "featured": "გამორჩეული განცხადებები",
+    "recent": "ბოლო განცხადებები",
+    "viewAll": "ყველას ნახვა",
+    "postAd": "განცხადების დამატება",
+    "readyToSell": "მზად ხართ გასაყიდად?",
+    "reachBuyers": "განათავსეთ განცხადება უფასოდ და მიწვდით ათასობით მყიდველს.",
+    "stats": {
+      "listings": "განცხადება",
+      "users": "მომხმარებელი",
+      "cities": "ქალაქი"
+    },
+    "newPlatform": "კავკასიის ახალი პლატფორმა"
+  },
+  "search": {
+    "title": "ძებნის შედეგები",
+    "allListings": "ყველა განცხადება",
+    "filters": "ფილტრები",
+    "sort": {
+      "label": "სორტირება",
+      "newest": "უახლესი",
+      "oldest": "უძველესი",
+      "priceAsc": "ფასი: დაბალიდან მაღლა",
+      "priceDesc": "ფასი: მაღლიდან დაბლა"
+    },
+    "results": "{count} განცხადება მოიძებნა",
+    "prev": "წინა",
+    "next": "შემდეგი"
+  },
+  "listing": {
+    "description": "აღწერა",
+    "specifications": "მახასიათებლები",
+    "location": "მდებარეობა",
+    "seller": "გამყიდველი",
+    "similar": "მსგავსი განცხადებები",
+    "views": "ნახვა",
+    "posted": "გამოქვეყნდა",
+    "updated": "განახლდა",
+    "promoted": "გამორჩეული",
+    "verified": "დადასტურებული",
+    "memberSince": "წევრია"
+  },
+  "categories": {
+    "cars": "ავტომობილები",
+    "realEstate": "უძრავი ქონება",
+    "electronics": "ელექტრონიკა",
+    "furniture": "ავეჯი",
+    "clothing": "ტანსაცმელი",
+    "other": "სხვა"
+  },
+  "filters": {
+    "category": "კატეგორია",
+    "location": "მდებარეობა",
+    "priceRange": "ფასის დიაპაზონი",
+    "minPrice": "მინ",
+    "maxPrice": "მაქს",
+    "make": "მარკა",
+    "model": "მოდელი",
+    "year": "წელი",
+    "yearFrom": "წლიდან",
+    "yearTo": "წლამდე",
+    "mileage": "გარბენი",
+    "fuelType": "საწვავის ტიპი",
+    "transmission": "გადაცემათა კოლოფი",
+    "propertyType": "ტიპი",
+    "rooms": "ოთახები",
+    "area": "ფართი",
+    "floor": "სართული"
+  },
+  "fuel": {
+    "petrol": "ბენზინი",
+    "diesel": "დიზელი",
+    "hybrid": "ჰიბრიდი",
+    "electric": "ელექტრო",
+    "gas": "გაზი"
+  },
+  "transmission": {
+    "automatic": "ავტომატური",
+    "manual": "მექანიკური",
+    "tiptronic": "ტიპტრონიკი"
+  },
+  "property": {
+    "apartment": "ბინა",
+    "house": "სახლი",
+    "commercial": "კომერციული",
+    "land": "მიწა"
+  },
+  "breadcrumb": {
+    "home": "მთავარი"
+  },
+  "footer": {
+    "about": "ჩვენს შესახებ",
+    "contact": "კონტაქტი",
+    "terms": "მომსახურების პირობები",
+    "privacy": "კონფიდენციალურობის პოლიტიკა",
+    "help": "დახმარება",
+    "copyright": "© 2025 Shemodi. ყველა უფლება დაცულია."
+  }
+}

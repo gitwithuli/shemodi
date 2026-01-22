@@ -1,0 +1,142 @@
+{
+  "common": {
+    "search": "Axtar",
+    "listings": "Elanlar",
+    "price": "Qiymət",
+    "location": "Ünvan",
+    "contact": "Əlaqə",
+    "call": "Zəng et",
+    "message": "Mesaj",
+    "share": "Paylaş",
+    "favorite": "Seçilmişlərə əlavə et",
+    "remove": "Sil",
+    "save": "Saxla",
+    "cancel": "Ləğv et",
+    "apply": "Tətbiq et",
+    "clear": "Təmizlə",
+    "all": "Hamısı",
+    "loading": "Yüklənir...",
+    "noResults": "Nəticə tapılmadı",
+    "showMore": "Daha çox",
+    "showLess": "Daha az"
+  },
+  "nav": {
+    "home": "Ana səhifə",
+    "cars": "Avtomobillər",
+    "realEstate": "Daşınmaz əmlak",
+    "electronics": "Elektronika",
+    "furniture": "Mebel",
+    "postAd": "Elan yerləşdir",
+    "login": "Daxil ol",
+    "register": "Qeydiyyat",
+    "myAds": "Elanlarım",
+    "favorites": "Seçilmişlər",
+    "messages": "Mesajlar",
+    "settings": "Parametrlər",
+    "logout": "Çıxış"
+  },
+  "home": {
+    "hero": {
+      "title": "Qafqazda Al və Sat",
+      "subtitle": "Avtomobillər, daşınmaz əmlak və daha çox",
+      "searchPlaceholder": "Nə axtarırsınız?"
+    },
+    "categories": "Kateqoriyalar",
+    "featured": "Seçilmiş Elanlar",
+    "recent": "Son Elanlar",
+    "viewAll": "Hamısına bax",
+    "postAd": "Elan Ver",
+    "readyToSell": "Satmağa hazırsınız?",
+    "reachBuyers": "Elanınızı pulsuz yerləşdirin və minlərlə alıcıya çatın.",
+    "stats": {
+      "listings": "elan",
+      "users": "istifadəçi",
+      "cities": "şəhər"
+    },
+    "newPlatform": "Qafqazın yeni platforması"
+  },
+  "search": {
+    "title": "Axtarış Nəticələri",
+    "allListings": "Bütün Elanlar",
+    "filters": "Filtrlər",
+    "sort": {
+      "label": "Sırala",
+      "newest": "Ən yeni",
+      "oldest": "Ən köhnə",
+      "priceAsc": "Qiymət: Aşağıdan yuxarı",
+      "priceDesc": "Qiymət: Yuxarıdan aşağı"
+    },
+    "results": "{count} elan tapıldı",
+    "prev": "Əvvəlki",
+    "next": "Sonrakı"
+  },
+  "listing": {
+    "description": "Təsvir",
+    "specifications": "Xüsusiyyətlər",
+    "location": "Ünvan",
+    "seller": "Satıcı",
+    "similar": "Oxşar Elanlar",
+    "views": "baxış",
+    "posted": "Yerləşdirilib",
+    "updated": "Yenilənib",
+    "promoted": "Seçilmiş",
+    "verified": "Təsdiqlənib",
+    "memberSince": "Üzvlük tarixi"
+  },
+  "categories": {
+    "cars": "Avtomobillər",
+    "realEstate": "Daşınmaz Əmlak",
+    "electronics": "Elektronika",
+    "furniture": "Mebel",
+    "clothing": "Geyim",
+    "other": "Digər"
+  },
+  "filters": {
+    "category": "Kateqoriya",
+    "location": "Ünvan",
+    "priceRange": "Qiymət Aralığı",
+    "minPrice": "Min",
+    "maxPrice": "Max",
+    "make": "Marka",
+    "model": "Model",
+    "year": "İl",
+    "yearFrom": "İldən",
+    "yearTo": "İlə",
+    "mileage": "Yürüş",
+    "fuelType": "Yanacaq növü",
+    "transmission": "Ötürücü",
+    "propertyType": "Növ",
+    "rooms": "Otaq",
+    "area": "Sahə",
+    "floor": "Mərtəbə"
+  },
+  "fuel": {
+    "petrol": "Benzin",
+    "diesel": "Dizel",
+    "hybrid": "Hibrid",
+    "electric": "Elektrik",
+    "gas": "Qaz"
+  },
+  "transmission": {
+    "automatic": "Avtomat",
+    "manual": "Mexaniki",
+    "tiptronic": "Tiptronik"
+  },
+  "property": {
+    "apartment": "Mənzil",
+    "house": "Ev",
+    "commercial": "Kommersiya",
+    "land": "Torpaq"
+  },
+  "breadcrumb": {
+    "home": "Ana səhifə"
+  },
+  "footer": {
+    "about": "Haqqımızda",
+    "contact": "Əlaqə",
+    "terms": "İstifadə Şərtləri",
+    "privacy": "Məxfilik Siyasəti",
+    "help": "Kömək",
+    "copyright": "© 2025 Shemodi. Bütün hüquqlar qorunur."
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "common": {
+    "search": "Ara",
+    "listings": "İlanlar",
+    "price": "Fiyat",
+    "location": "Konum",
+    "contact": "İletişim",
+    "call": "Ara",
+    "message": "Mesaj",
+    "share": "Paylaş",
+    "favorite": "Favorilere ekle",
+    "remove": "Kaldır",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "apply": "Uygula",
+    "clear": "Temizle",
+    "all": "Tümü",
+    "loading": "Yükleniyor...",
+    "noResults": "Sonuç bulunamadı",
+    "showMore": "Daha fazla",
+    "showLess": "Daha az"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "cars": "Araçlar",
+    "realEstate": "Emlak",
+    "electronics": "Elektronik",
+    "furniture": "Mobilya",
+    "postAd": "İlan Ver",
+    "login": "Giriş",
+    "register": "Kayıt Ol",
+    "myAds": "İlanlarım",
+    "favorites": "Favoriler",
+    "messages": "Mesajlar",
+    "settings": "Ayarlar",
+    "logout": "Çıkış"
+  },
+  "home": {
+    "hero": {
+      "title": "Kafkasya'da Al ve Sat",
+      "subtitle": "Araçlar, emlak ve daha fazlası",
+      "searchPlaceholder": "Ne arıyorsunuz?"
+    },
+    "categories": "Kategoriler",
+    "featured": "Öne Çıkan İlanlar",
+    "recent": "Son İlanlar",
+    "viewAll": "Tümünü Gör",
+    "postAd": "İlan Ver",
+    "readyToSell": "Satmaya hazır mısınız?",
+    "reachBuyers": "İlanınızı ücretsiz verin ve binlerce alıcıya ulaşın.",
+    "stats": {
+      "listings": "ilan",
+      "users": "kullanıcı",
+      "cities": "şehir"
+    },
+    "newPlatform": "Kafkasya'nın yeni platformu"
+  },
+  "search": {
+    "title": "Arama Sonuçları",
+    "allListings": "Tüm İlanlar",
+    "filters": "Filtreler",
+    "sort": {
+      "label": "Sırala",
+      "newest": "En yeni",
+      "oldest": "En eski",
+      "priceAsc": "Fiyat: Düşükten yükseğe",
+      "priceDesc": "Fiyat: Yüksekten düşüğe"
+    },
+    "results": "{count} ilan bulundu",
+    "prev": "Önceki",
+    "next": "Sonraki"
+  },
+  "listing": {
+    "description": "Açıklama",
+    "specifications": "Özellikler",
+    "location": "Konum",
+    "seller": "Satıcı",
+    "similar": "Benzer İlanlar",
+    "views": "görüntülenme",
+    "posted": "Yayınlandı",
+    "updated": "Güncellendi",
+    "promoted": "Öne Çıkan",
+    "verified": "Onaylı",
+    "memberSince": "Üyelik başlangıcı"
+  },
+  "categories": {
+    "cars": "Araçlar",
+    "realEstate": "Emlak",
+    "electronics": "Elektronik",
+    "furniture": "Mobilya",
+    "clothing": "Giyim",
+    "other": "Diğer"
+  },
+  "filters": {
+    "category": "Kategori",
+    "location": "Konum",
+    "priceRange": "Fiyat Aralığı",
+    "minPrice": "Min",
+    "maxPrice": "Max",
+    "make": "Marka",
+    "model": "Model",
+    "year": "Yıl",
+    "yearFrom": "Yıldan",
+    "yearTo": "Yıla",
+    "mileage": "Kilometre",
+    "fuelType": "Yakıt Tipi",
+    "transmission": "Vites",
+    "propertyType": "Tip",
+    "rooms": "Oda",
+    "area": "Alan",
+    "floor": "Kat"
+  },
+  "fuel": {
+    "petrol": "Benzin",
+    "diesel": "Dizel",
+    "hybrid": "Hibrit",
+    "electric": "Elektrik",
+    "gas": "LPG"
+  },
+  "transmission": {
+    "automatic": "Otomatik",
+    "manual": "Manuel",
+    "tiptronic": "Tiptronik"
+  },
+  "property": {
+    "apartment": "Daire",
+    "house": "Müstakil",
+    "commercial": "Ticari",
+    "land": "Arsa"
+  },
+  "breadcrumb": {
+    "home": "Ana Sayfa"
+  },
+  "footer": {
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "terms": "Kullanım Koşulları",
+    "privacy": "Gizlilik Politikası",
+    "help": "Yardım",
+    "copyright": "© 2025 Shemodi. Tüm hakları saklıdır."
+  }
+}

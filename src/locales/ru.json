@@ -1,0 +1,142 @@
+{
+  "common": {
+    "search": "Поиск",
+    "listings": "Объявления",
+    "price": "Цена",
+    "location": "Местоположение",
+    "contact": "Контакт",
+    "call": "Позвонить",
+    "message": "Сообщение",
+    "share": "Поделиться",
+    "favorite": "В избранное",
+    "remove": "Удалить",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "apply": "Применить",
+    "clear": "Очистить",
+    "all": "Все",
+    "loading": "Загрузка...",
+    "noResults": "Ничего не найдено",
+    "showMore": "Показать больше",
+    "showLess": "Показать меньше"
+  },
+  "nav": {
+    "home": "Главная",
+    "cars": "Автомобили",
+    "realEstate": "Недвижимость",
+    "electronics": "Электроника",
+    "furniture": "Мебель",
+    "postAd": "Подать объявление",
+    "login": "Войти",
+    "register": "Регистрация",
+    "myAds": "Мои объявления",
+    "favorites": "Избранное",
+    "messages": "Сообщения",
+    "settings": "Настройки",
+    "logout": "Выйти"
+  },
+  "home": {
+    "hero": {
+      "title": "Покупайте и продавайте на Кавказе",
+      "subtitle": "Автомобили, недвижимость и многое другое",
+      "searchPlaceholder": "Что вы ищете?"
+    },
+    "categories": "Категории",
+    "featured": "Рекомендуемые объявления",
+    "recent": "Недавние объявления",
+    "viewAll": "Смотреть все",
+    "postAd": "Подать объявление",
+    "readyToSell": "Готовы продать что-то?",
+    "reachBuyers": "Разместите объявление бесплатно и найдите тысячи покупателей.",
+    "stats": {
+      "listings": "объявлений",
+      "users": "пользователей",
+      "cities": "городов"
+    },
+    "newPlatform": "Новая платформа для Кавказа"
+  },
+  "search": {
+    "title": "Результаты поиска",
+    "allListings": "Все объявления",
+    "filters": "Фильтры",
+    "sort": {
+      "label": "Сортировка",
+      "newest": "Сначала новые",
+      "oldest": "Сначала старые",
+      "priceAsc": "Цена: по возрастанию",
+      "priceDesc": "Цена: по убыванию"
+    },
+    "results": "Найдено {count} объявлений",
+    "prev": "Назад",
+    "next": "Далее"
+  },
+  "listing": {
+    "description": "Описание",
+    "specifications": "Характеристики",
+    "location": "Местоположение",
+    "seller": "Продавец",
+    "similar": "Похожие объявления",
+    "views": "просмотров",
+    "posted": "Опубликовано",
+    "updated": "Обновлено",
+    "promoted": "Рекомендуемое",
+    "verified": "Проверено",
+    "memberSince": "На сайте с"
+  },
+  "categories": {
+    "cars": "Автомобили",
+    "realEstate": "Недвижимость",
+    "electronics": "Электроника",
+    "furniture": "Мебель",
+    "clothing": "Одежда",
+    "other": "Другое"
+  },
+  "filters": {
+    "category": "Категория",
+    "location": "Местоположение",
+    "priceRange": "Диапазон цен",
+    "minPrice": "Мин",
+    "maxPrice": "Макс",
+    "make": "Марка",
+    "model": "Модель",
+    "year": "Год",
+    "yearFrom": "Год от",
+    "yearTo": "Год до",
+    "mileage": "Пробег",
+    "fuelType": "Тип топлива",
+    "transmission": "Коробка передач",
+    "propertyType": "Тип",
+    "rooms": "Комнаты",
+    "area": "Площадь",
+    "floor": "Этаж"
+  },
+  "fuel": {
+    "petrol": "Бензин",
+    "diesel": "Дизель",
+    "hybrid": "Гибрид",
+    "electric": "Электро",
+    "gas": "Газ"
+  },
+  "transmission": {
+    "automatic": "Автомат",
+    "manual": "Механика",
+    "tiptronic": "Типтроник"
+  },
+  "property": {
+    "apartment": "Квартира",
+    "house": "Дом",
+    "commercial": "Коммерческая",
+    "land": "Земля"
+  },
+  "breadcrumb": {
+    "home": "Главная"
+  },
+  "footer": {
+    "about": "О нас",
+    "contact": "Контакты",
+    "terms": "Условия использования",
+    "privacy": "Политика конфиденциальности",
+    "help": "Помощь",
+    "copyright": "© 2025 Shemodi. Все права защищены."
+  }
+}
